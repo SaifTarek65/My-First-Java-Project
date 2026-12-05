@@ -57,6 +57,7 @@ public class Main {
         output.println("Avg: " + avg);
         output.println("Passed: " + Pcount);
         output.println("Faild: " + Fcount);
+        System.out.println("SaifTarek65");
 
         input.close();
 
